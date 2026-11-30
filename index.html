@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una introducción visual a la experiencia de usuario y sus principios.">
+  <title>UX — Experiencia de Usuario | Wiki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar" id="inicio">
+  <a class="logo" href="#inicio">WIKI <span> / UX</span></a>
+  <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#aprende">Aprende</a><a href="#conceptos">Conceptos</a><a href="#proceso">Proceso</a><a href="#recursos">Recursos</a><a href="#glosario">Glosario</a>
+  </nav>
+  <a class="header-cta" href="#aprende">Explorar ↗</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-topline"><span>DISEÑO Y COMUNICACIÓN GRÁFICA</span><span>WIKI EDUCATIVA · 01</span></div>
+    <div class="hero-center">
+      <p class="hero-kicker">UNA MIRADA AL DISEÑO DIGITAL</p>
+      <h1>Experiencia<br>de <em>usuario.</em></h1>
+      <p class="hero-description">Diseñar no es solamente crear algo que se vea bien.<br>Es construir experiencias que tengan sentido para las personas.</p>
+      <a class="hero-button" href="#aprende">DESCUBRE UX <span>↘</span></a>
+    </div>
+    <div class="hero-visual" aria-label="Composición visual abstracta de una interfaz digital">
+      <div class="floating-note note-left">LAS PERSONAS<br>AL CENTRO</div>
+      <div class="device device-back"><div class="device-bar"></div><div class="skeleton s1"></div><div class="skeleton s2"></div><div class="skeleton s3"></div><div class="skeleton s4"></div></div>
+      <div class="device device-front"><div class="device-top"><i></i><i></i><i></i></div><div class="device-title">Hello,<br><em>human.</em></div><div class="device-pill"></div><div class="device-lines"></div><div class="device-circle"></div></div>
+      <div class="floating-note note-right">OBSERVAR<br>· COMPRENDER ·<br>MEJORAR</div>
+      <span class="hero-star">✳</span>
+    </div>
+    <div class="hero-bottom"><span>01 — INTRODUCCIÓN</span><span>SCROLL PARA EXPLORAR ↓</span></div>
+  </section>
+
+  <section class="intro section-wrap" id="aprende">
+    <div class="intro-image">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1100&q=85" alt="Proceso de diseño de una interfaz digital" class="zoomable">
+      <span class="image-stamp">DISEÑO<br>CON<br>INTENCIÓN</span>
+    </div>
+    <div class="intro-copy">
+      <p class="eyebrow">01 / ¿QUÉ ES UX?</p>
+      <h2>La experiencia<br>está en <em>los detalles.</em></h2>
+      <p>La experiencia de usuario (UX, por sus siglas en inglés) reúne las percepciones, emociones y respuestas que una persona desarrolla al interactuar con un producto, servicio o sistema.</p>
+      <p>Su objetivo es comprender a las personas y diseñar soluciones útiles, accesibles y fáciles de utilizar. Cada decisión —desde la organización del contenido hasta una interacción— influye en la experiencia.</p>
+      <a class="under-link" href="#conceptos">CONOCE SUS PRINCIPIOS <span>↗</span></a>
+    </div>
+  </section>
+
+  <section class="concepts section-wrap" id="conceptos">
+    <div class="section-title"><div><p class="eyebrow">02 / CONCEPTOS ESENCIALES</p><h2>Las piezas de<br><em>una experiencia.</em></h2></div><p>UX se construye desde distintas disciplinas y decisiones que trabajan en conjunto.</p></div>
+    <div class="concept-grid">
+      <article class="concept-card"><div class="concept-photo photo-one"><span class="photo-mark">01</span><div class="mini-wire"><i></i><i></i><i></i><b></b></div></div><h3>Experiencia de usuario</h3><p>La percepción global que una persona tiene al utilizar un producto o servicio.</p><span class="tag">UX · USER EXPERIENCE</span></article>
+      <article class="concept-card"><div class="concept-photo photo-two"><span class="photo-mark">02</span><div class="mini-ui"><b></b><i></i><i></i><i></i></div></div><h3>Interfaz de usuario</h3><p>Los elementos visuales e interactivos con los que una persona se relaciona.</p><span class="tag">UI · USER INTERFACE</span></article>
+      <article class="concept-card"><div class="concept-photo photo-three"><span class="photo-mark">03</span><div class="mini-target">◎</div></div><h3>Usabilidad</h3><p>Qué tan fácil y eficiente resulta utilizar un producto para cumplir un objetivo.</p><span class="tag">FACILIDAD DE USO</span></article>
+      <article class="concept-card"><div class="concept-photo photo-four"><span class="photo-mark">04</span><div class="mini-access">Aa</div></div><h3>Accesibilidad</h3><p>Crear experiencias que puedan ser utilizadas por personas con distintas capacidades.</p><span class="tag">DISEÑO INCLUSIVO</span></article>
+    </div>
+  </section>
+
+  <section class="feature-band" id="proceso">
+    <div class="section-wrap">
+      <div class="feature-heading"><p class="eyebrow">03 / DEL PROBLEMA A LA SOLUCIÓN</p><h2>El proceso detrás<br>de <em>cada experiencia.</em></h2></div>
+      <div class="feature-images">
+        <figure><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85" alt="Equipo colaborando durante una investigación" class="zoomable"><figcaption><span>01</span> INVESTIGAR Y COMPRENDER</figcaption></figure>
+        <figure><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1586717799252-bd134ad00e26?auto=format&fit=crop&w=1000&q=85" alt="Bocetos y prototipos de diseño" class="zoomable"><figcaption><span>02</span> IDEAR, PROTOTIPAR Y EVALUAR</figcaption></figure>
+      </div>
+      <p class="band-note">OBSERVAR. PREGUNTAR. PROBAR. VOLVER A MEJORAR.</p>
+    </div>
+  </section>
+
+  <section class="process section-wrap">
+    <div class="process-copy"><p class="eyebrow">04 / ¿CÓMO SE DISEÑA?</p><h2>De las ideas<br>a la <em>experiencia.</em></h2><p>El diseño UX es un proceso iterativo. No existe una única ruta: se aprende de las personas, se ponen a prueba las propuestas y se mejora con cada hallazgo.</p><a class="under-link" href="#glosario">EXPLORA EL GLOSARIO <span>↗</span></a></div>
+    <div class="steps">
+      <article><span>01</span><div><h3>Investigar</h3><p>Conocer necesidades, comportamientos y contexto.</p></div><b>＋</b></article>
+      <article><span>02</span><div><h3>Definir</h3><p>Delimitar el problema y establecer objetivos.</p></div><b>＋</b></article>
+      <article><span>03</span><div><h3>Idear y prototipar</h3><p>Explorar alternativas y representar posibles soluciones.</p></div><b>＋</b></article>
+      <article><span>04</span><div><h3>Evaluar y mejorar</h3><p>Probar, identificar dificultades y realizar ajustes.</p></div><b>＋</b></article>
+    </div>
+  </section>
+
+  <section class="glossary" id="glosario">
+    <div class="section-wrap glossary-inner">
+      <div><p class="eyebrow">05 / PARA RECORDAR</p><h2>El lenguaje<br>de <em>UX.</em></h2><p>Conceptos frecuentes que te ayudarán a comprender y comunicar el proceso de diseño.</p></div>
+      <div class="glossary-list">
+        <details><summary>Persona usuaria <span>+</span></summary><p>Representación del público al que se dirige un producto o servicio, construida a partir de investigación.</p></details>
+        <details><summary>Wireframe <span>+</span></summary><p>Esquema que muestra la estructura y distribución de los elementos de una interfaz.</p></details>
+        <details><summary>Prototipo <span>+</span></summary><p>Modelo preliminar que permite explorar y evaluar una solución antes de desarrollarla.</p></details>
+        <details><summary>Arquitectura de información <span>+</span></summary><p>Organización y estructura del contenido para facilitar su búsqueda y comprensión.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="resources section-wrap" id="recursos">
+    <div class="resources-copy"><p class="eyebrow">06 / SIGUE EXPLORANDO</p><h2>El aprendizaje<br>no termina aquí.</h2><p>Consulta estas fuentes para profundizar en los principios de la experiencia de usuario.</p></div>
+    <div class="resource-list">
+      <a href="https://www.nngroup.com/articles/definition-user-experience/" target="_blank" rel="noopener noreferrer"><span>01</span><b>Nielsen Norman Group</b><small>Definición de experiencia de usuario ↗</small></a>
+      <a href="https://www.interaction-design.org/literature/topics/ux-design" target="_blank" rel="noopener noreferrer"><span>02</span><b>Interaction Design Foundation</b><small>Introducción al diseño UX ↗</small></a>
+      <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/" target="_blank" rel="noopener noreferrer"><span>03</span><b>W3C — WAI</b><small>Introducción a la accesibilidad ↗</small></a>
+    </div>
+  </section>
+</main>
+<button class="back-to-top" type="button" aria-label="Volver al inicio">↑</button>
+<div class="image-viewer" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen" hidden>
+<button class="viewer-close" type="button" aria-label="Cerrar imagen">×</button><img src="" alt=""><p class="viewer-caption"></p></div>
+<footer class="footer">
+  <div class="section-wrap footer-main"><a class="logo" href="#inicio">WIKI <span> / UX</span></a><p>Diseñar experiencias comienza por comprender a las personas.</p><a href="#inicio">VOLVER ARRIBA ↑</a></div>
+  <div class="section-wrap footer-bottom"><span>WIKI · UX / EXPERIENCIA DE USUARIO</span><span>PROYECTO ACADÉMICO · DISEÑO Y COMUNICACIÓN GRÁFICA</span></div>
+</footer>
+</body>
+</html>

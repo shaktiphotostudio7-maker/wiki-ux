@@ -1,0 +1,5 @@
+WIKI UX — ETAPA 5
+
+Prueba los enlaces del menú, los botones de exploración, las fotografías ampliables (cerrar con X, clic fuera o Escape), el glosario desplegable, los enlaces externos y el botón flotante para volver arriba. Reduce el ancho del navegador para probar el menú móvil.
+
+Las imágenes usan carga diferida y decodificación asíncrona. Las imágenes remotas y Google Fonts requieren internet. El video de demostración se entrega como MP4 separado del ZIP del sitio.
